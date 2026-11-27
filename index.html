@@ -8,14 +8,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="topbar"><div class="wrap">
-  <div class="loc">📍 التوصيل إلى:
+  <div class="loc"><i class="fa-solid fa-location-dot"></i> التوصيل إلى:
     <select id="city" aria-label="اختر المدينة"><option>الغردقة</option><option>القاهرة</option><option>الإسكندرية</option><option>كل المناطق</option></select>
   </div>
-  <div class="promo">🚚 توصيل سريع من أكتر من متجر في طلب واحد</div>
+  <div class="promo"><i class="fa-solid fa-truck-fast"></i> توصيل سريع من أكتر من متجر في طلب واحد</div>
 </div></div>
 
 <header class="main"><div class="wrap">
@@ -32,32 +33,32 @@
 <main class="wrap">
   <div class="hero"><div class="slider" id="slider">
     <div class="slides" id="slides">
-      <div class="slide s1"><div><span class="tag">جديد</span><h2>اطلب من كذا متجر<br>وتوصيلة واحدة بس</h2><p>وفّر في الشحن، والمندوب يجمعلك طلباتك كلها من المتاجر في مشوار واحد.</p><a class="btn btn-primary" href="#offers">تسوّق دلوقتي ←</a></div><div class="art">🛍️</div></div>
-      <div class="slide s2"><div><span class="tag">عروض الجمعة</span><h2>خصومات لحد 50%<br>على الإلكترونيات</h2><p>عروض لفترة محدودة من أحسن المتاجر في منطقتك.</p><a class="btn btn-light" href="#offers">شوف العروض ←</a></div><div class="art">🎧</div></div>
-      <div class="slide s3"><div><span class="tag">توصيل سريع</span><h2>أجيبلك لحد باب البيت<br>في نفس اليوم</h2><p>اختار توصيل عادي أو سريع، والسعر النهائي قدامك قبل التأكيد.</p><a class="btn btn-primary" href="#new">اكتشف المتاجر ←</a></div><div class="art">🛵</div></div>
+      <div class="slide s1"><div class="txt"><span class="tag">جديد</span><h2>اطلب من كذا متجر<br>وتوصيلة واحدة بس</h2><p>وفّر في الشحن، والمندوب يجمعلك طلباتك كلها من المتاجر في مشوار واحد.</p><a class="btn btn-primary" href="#offers">تسوّق دلوقتي <i class="fa-solid fa-arrow-left"></i></a></div><div class="art"><img src="img/sneakers.jpg" alt="" class="a1"><img src="img/headphones.jpg" alt="" class="a2"></div></div>
+      <div class="slide s2"><div class="txt"><span class="tag">عروض الجمعة</span><h2>خصومات لحد 50%<br>على الإلكترونيات</h2><p>عروض لفترة محدودة من أحسن المتاجر في منطقتك.</p><a class="btn btn-light" href="#offers">شوف العروض <i class="fa-solid fa-arrow-left"></i></a></div><div class="art"><img src="img/phone.jpg" alt="" class="a1"><img src="img/watch.jpg" alt="" class="a2"></div></div>
+      <div class="slide s3"><div class="txt"><span class="tag">توصيل سريع</span><h2>أجيبلك لحد باب البيت<br>في نفس اليوم</h2><p>اختار توصيل عادي أو سريع، والسعر النهائي قدامك قبل التأكيد.</p><a class="btn btn-primary" href="#new">اكتشف المتاجر <i class="fa-solid fa-arrow-left"></i></a></div><div class="art"><img src="img/sofa.jpg" alt="" class="a1"><img src="img/laptop.jpg" alt="" class="a2"></div></div>
     </div>
     <div class="dots" id="dots"></div>
   </div></div>
 
   <div class="trust">
-    <div><span>🚚</span><p>توصيل سريع<small>لحد باب البيت</small></p></div>
-    <div><span>💵</span><p>الدفع عند الاستلام<small>من غير مخاطرة</small></p></div>
-    <div><span>🏪</span><p>متاجر محلية<small>منتجات موثوقة</small></p></div>
-    <div><span>💬</span><p>دعم واتساب<small>على مدار اليوم</small></p></div>
+    <div><i class="fa-solid fa-truck-fast"></i><p>توصيل سريع<small>لحد باب البيت</small></p></div>
+    <div><i class="fa-solid fa-money-bill-wave"></i><p>الدفع عند الاستلام<small>من غير مخاطرة</small></p></div>
+    <div><i class="fa-solid fa-store"></i><p>متاجر محلية<small>منتجات موثوقة</small></p></div>
+    <div><i class="fa-brands fa-whatsapp"></i><p>دعم واتساب<small>على مدار اليوم</small></p></div>
   </div>
 
   <section class="block"><div class="head"><div><h3>الأقسام</h3></div></div>
     <div class="cats" id="cats"></div></section>
 
-  <section class="block" id="offers"><div class="head"><div><h3>عروض محدودة 🔥</h3><p>خصومات بتخلص قريب</p></div><a href="#">عرض الكل ←</a></div>
+  <section class="block" id="offers"><div class="head"><div><h3>عروض محدودة</h3><p>خصومات بتخلص قريب</p></div><a href="#">عرض الكل <i class="fa-solid fa-arrow-left"></i></a></div>
     <div class="hscroll" id="offerRow"></div></section>
 
-  <section class="block"><div class="head"><div><h3>متاجر مميزة</h3><p>اتابع متاجرك المفضلة</p></div><a href="#">كل المتاجر ←</a></div>
+  <section class="block"><div class="head"><div><h3>متاجر مميزة</h3><p>اتابع متاجرك المفضلة</p></div><a href="#">كل المتاجر <i class="fa-solid fa-arrow-left"></i></a></div>
     <div class="stores" id="stores"></div></section>
 
   <div class="banner"><div><h3>عندك متجر؟ ابدأ البيع على أجيبلك</h3><p>سجّل متجرك وابدأ استقبل طلبات من عملاء منطقتك.</p></div><a class="btn btn-primary" href="#">سجّل متجرك</a></div>
 
-  <section class="block" id="new"><div class="head"><div><h3>وصل حديثاً ✨</h3></div><a href="#">عرض الكل ←</a></div>
+  <section class="block" id="new"><div class="head"><div><h3>وصل حديثاً</h3></div><a href="#">عرض الكل <i class="fa-solid fa-arrow-left"></i></a></div>
     <div class="hscroll" id="newRow"></div></section>
 
   <section class="block"><div class="head"><div><h3 id="gridTitle">منتجات تعجبك</h3><p id="gridCount"></p></div></div>
@@ -67,8 +68,8 @@
 <footer><div class="wrap">
   <div><h5>أجيبلك</h5><p>كل اللي محتاجه يوصلك.<br>تسوّق من متاجر منطقتك في مكان واحد.</p></div>
   <div><h5>روابط</h5><a href="#">من نحن</a><a href="#">الشروط والأحكام</a><a href="#">سياسة الخصوصية</a></div>
-  <div><h5>الدعم</h5><a href="#">واتساب: 01008638673</a><a href="#">انضم كمندوب</a></div>
-</div><div class="copy">صفحة تجريبية للتصميم — المنتجات والأسعار وهمية</div></footer>
+  <div><h5>الدعم</h5><a href="#"><i class="fa-brands fa-whatsapp"></i> واتساب: 01008638673</a><a href="#">انضم كمندوب</a></div>
+</div><div class="copy">صفحة تجريبية للتصميم — المنتجات والأسعار وهمية · الصور من <a href="https://unsplash.com" style="display:inline;text-decoration:underline">Unsplash</a></div></footer>
 
 <nav class="bnav" aria-label="التنقل"><div>
   <a class="on" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a>
